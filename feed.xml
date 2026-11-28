@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Kalabalık grupta yüz boyama sırası nasıl düzenlenir?</title>
+      <link>https://izmitetkinlik.com/blog/kalabalik-grupta-yuz-boyama-sirasi/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/kalabalik-grupta-yuz-boyama-sirasi/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Okul &amp; Kreş</category>
+      <description>Okulda, kreşte ya da kalabalık partide yüz boyama sırası nasıl kurulur? Grup listesi, paralel etkinlik ve desen seçimi önerileri.</description>
+    </item>
     <item>
       <title>Partide çocuklar tartışırsa ne yapılır?</title>
       <link>https://izmitetkinlik.com/blog/partide-cocuklar-tartisirsa-ne-yapilir/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 31 Oct 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Çocuk partisinde hediyeleri misafirlerin önünde mi, sonra mı açmalı? Yaşa göre seçim, teşekkür, hediye masası ve hediyesiz davet önerileri.</description>
-    </item>
-    <item>
-      <title>Çocuk doğum günü davetiyesi ne zaman gönderilir?</title>
-      <link>https://izmitetkinlik.com/blog/cocuk-dogum-gunu-davetiyesi-ne-zaman-gonderilir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-dogum-gunu-davetiyesi-ne-zaman-gonderilir/</guid>
-      <pubDate>Fri, 30 Oct 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Çocuk doğum günü davetiyesi ne kadar önce gönderilir, içinde neler yazmalı? Saat, adres, cevap isteği ve alerji satırı için kontrol listesi.</description>
     </item>
   </channel>
 </rss>

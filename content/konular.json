@@ -2000,7 +2000,7 @@
     },
     {
       "slug": "kalabalik-grupta-yuz-boyama-sirasi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-11-29",
       "title": "Kalabalık grupta yüz boyama sırası nasıl düzenlenir?",
       "question": "Okulda, kreşte ya da kalabalık bir partide yüz boyama sırası beklemeden ve karışıklık olmadan nasıl düzenlenir?",
@@ -2024,7 +2024,8 @@
         "Boyalı yüzle sınıfa dönmek sorun olur mu?"
       ],
       "yazilmayacaklar": "Kişi başı süre ya da toplam süre için rakam verilmez; boyalar için 'hipoalerjenik', 'zararsız', 'alerji yapmaz' gibi ifadeler ya da marka adı kullanılmaz; yüz boyacı sayısı ya da ekip büyüklüğü iddia edilmez; veli izni konusunda hukuki tavsiye verilmez.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-11-29"
     },
     {
       "slug": "okul-etkinligi-velilere-nasil-duyurulur",
