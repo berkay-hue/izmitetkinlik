@@ -2029,7 +2029,7 @@
     },
     {
       "slug": "okul-etkinligi-velilere-nasil-duyurulur",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-11-30",
       "title": "Okul etkinliği velilere nasıl duyurulur?",
       "question": "Okul ya da kreş, palyaço ve animatör etkinliğini velilere nasıl duyurmalı, hangi bilgileri paylaşmalı?",
@@ -2053,7 +2053,8 @@
         "Duyuruda etkinliğin içeriği ayrıntılı yazılmalı mı?"
       ],
       "yazilmayacaklar": "Kampanya oranı, fiyat ya da kişi başı ücret yazılmaz; resmi izin süreçleri ve veli onayı hakkında hukuki tavsiye verilmez; belirli okul adı geçmez; etkinlik süresi ya da ekip sayısı için rakam verilmez.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-11-30"
     },
     {
       "slug": "okulda-animasyon-icin-alan-nasil-hazirlanir",
