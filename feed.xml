@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Karne günü anaokulunda hangi etkinlikler yapılır?</title>
+      <link>https://izmitetkinlik.com/blog/karne-gunu-anaokulu-etkinlikleri/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/karne-gunu-anaokulu-etkinlikleri/</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Okul &amp; Kreş</category>
+      <description>Okul öncesinde karne günü için sınıf kutlama akışı, öğretmenin hazırladığı rozet fikri, grup oyunları, mini disco ve yüz boyama önerileri.</description>
+    </item>
     <item>
       <title>Okul etkinliği velilere nasıl duyurulur?</title>
       <link>https://izmitetkinlik.com/blog/okul-etkinligi-velilere-nasil-duyurulur/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
       <category>Rehber</category>
       <description>Kalabalıktan çekinen çocuk partide nasıl rahatlar? Zorlamadan katılım, erken gelmek, küçük görevler ve animatörle ön konuşma için öneriler.</description>
-    </item>
-    <item>
-      <title>Kardeşlere ortak doğum günü partisi yapılır mı?</title>
-      <link>https://izmitetkinlik.com/blog/kardesler-icin-ortak-dogum-gunu-partisi/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/kardesler-icin-ortak-dogum-gunu-partisi/</guid>
-      <pubDate>Sun, 01 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Yaşları farklı kardeşlere ya da ikizlere ortak doğum günü partisi nasıl yapılır? Pasta, oyun seçimi ve davetli listesi için öneriler.</description>
     </item>
   </channel>
 </rss>

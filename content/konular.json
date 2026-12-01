@@ -1145,7 +1145,7 @@
     },
     {
       "slug": "karne-gunu-anaokulu-etkinlikleri",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-01",
       "title": "Karne Günü Anaokulunda Ne Yapılır? Etkinlik Fikirleri",
       "question": "Karne günü okul öncesinde hangi etkinlikler yapılabilir?",
@@ -1171,7 +1171,8 @@
       ],
       "yazilmayacaklar": "Karne tarihini kesin yazma, MEB çalışma takvimine yönlendir. Kampanya oranı ya da fiyat yazma. Okul referansı, katılımcı sayısı verme. Çocuk fotoğrafı kullanma.",
       "duzeltme": "Set month 12. Say clearly that rozet and sertifika are prepared by the teacher. Cut the Haziran section to one line that links to anaokulu-mezuniyet-toreni-program-akisi.",
-      "son_tarih": "2027-01-10"
+      "son_tarih": "2027-01-10",
+      "yayin": "2026-12-01"
     },
     {
       "slug": "somestr-tatili-evde-cocuk-etkinlikleri",
