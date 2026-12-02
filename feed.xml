@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Okulda animasyon etkinliği için alan nasıl hazırlanır?</title>
+      <link>https://izmitetkinlik.com/blog/okulda-animasyon-icin-alan-nasil-hazirlanir/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/okulda-animasyon-icin-alan-nasil-hazirlanir/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Okul &amp; Kreş</category>
+      <description>Sınıfta, bahçede ya da salonda palyaço ve animatör etkinliği için alan hazırlığı: oturma düzeni, priz, açık alan ve final için pratik öneriler.</description>
+    </item>
     <item>
       <title>Karne günü anaokulunda hangi etkinlikler yapılır?</title>
       <link>https://izmitetkinlik.com/blog/karne-gunu-anaokulu-etkinlikleri/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 03 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Çocuk doğum gününde pasta başta mı, ortada mı, sonda mı kesilir? Akıştaki yeri, mum anı ve küçük yaşlar için pratik öneriler.</description>
-    </item>
-    <item>
-      <title>Utangaç çocuk partide nasıl rahatlar?</title>
-      <link>https://izmitetkinlik.com/blog/utangac-cocuk-partiye-nasil-katilir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/utangac-cocuk-partiye-nasil-katilir/</guid>
-      <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Rehber</category>
-      <description>Kalabalıktan çekinen çocuk partide nasıl rahatlar? Zorlamadan katılım, erken gelmek, küçük görevler ve animatörle ön konuşma için öneriler.</description>
     </item>
   </channel>
 </rss>

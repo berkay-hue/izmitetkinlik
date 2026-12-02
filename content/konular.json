@@ -2059,7 +2059,7 @@
     },
     {
       "slug": "okulda-animasyon-icin-alan-nasil-hazirlanir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-01",
       "title": "Okulda animasyon etkinliği için alan nasıl hazırlanır?",
       "question": "Sınıfta, bahçede ya da salonda yapılacak palyaço ve animatör etkinliği için okul alanı nasıl hazırlanmalı?",
@@ -2083,7 +2083,8 @@
         "Etkinlik sonrası temizlik için ne hazırlanmalı?"
       ],
       "yazilmayacaklar": "Kurulum süresi, alan ölçüsü ya da kişi sayısı için kesin rakam verilmez; kar spreyi ve köpük için güvenlik garantisi ya da kimyasal içerik iddiası yazılmaz; okulun bina güvenliği ya da yönetmelikler hakkında hukuki tavsiye verilmez; işletmenin sahne, ses sistemi gibi sitede olmayan ekipman getirdiği yazılmaz.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-02"
     },
     {
       "slug": "kreste-etkinlik-icin-en-uygun-saat",
