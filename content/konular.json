@@ -2088,7 +2088,7 @@
     },
     {
       "slug": "kreste-etkinlik-icin-en-uygun-saat",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-02",
       "title": "Kreşte etkinlik için en uygun saat hangisi?",
       "question": "Kreş ve anaokulunda palyaço ya da animatör etkinliği günün hangi saatinde yapılırsa çocuklar en çok keyif alır?",
@@ -2112,7 +2112,8 @@
         "Yoğun dönemlerde saat seçeneği daralır mı?"
       ],
       "yazilmayacaklar": "Etkinliğin kaç dakika ya da saat süreceği yazılmaz; uyku ve beslenme konusunda tıbbi iddia kurulmaz; kampanya oranı ya da tarihi yazılmaz; belirli kreş adı geçmez; yoğun dönemlerde belirli saatlerin 'kesin müsait' olduğu taahhüdü verilmez.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-03"
     },
     {
       "slug": "cocuk-partisi-icin-hangi-hizmetler-secilmeli",

@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Kreşte etkinlik için en uygun saat hangisi?</title>
+      <link>https://izmitetkinlik.com/blog/kreste-etkinlik-icin-en-uygun-saat/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/kreste-etkinlik-icin-en-uygun-saat/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Okul &amp; Kreş</category>
+      <description>Kreş ve anaokulunda palyaço ya da animatör etkinliği için saat seçerken kahvaltı, uyku ve servis saatine göre plan yapmanın yolları.</description>
+    </item>
     <item>
       <title>Okulda animasyon etkinliği için alan nasıl hazırlanır?</title>
       <link>https://izmitetkinlik.com/blog/okulda-animasyon-icin-alan-nasil-hazirlanir/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 04 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Çocuğunuzun doğum gününe tüm sınıfı mı, yakın arkadaşlarını mı çağırmalısınız? Kırgınlık yaşatmadan karar vermek için pratik öneriler.</description>
-    </item>
-    <item>
-      <title>Çocuk partisinde pasta ne zaman kesilir?</title>
-      <link>https://izmitetkinlik.com/blog/cocuk-partisinde-pasta-ne-zaman-kesilir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-partisinde-pasta-ne-zaman-kesilir/</guid>
-      <pubDate>Tue, 03 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Çocuk doğum gününde pasta başta mı, ortada mı, sonda mı kesilir? Akıştaki yeri, mum anı ve küçük yaşlar için pratik öneriler.</description>
     </item>
   </channel>
 </rss>
