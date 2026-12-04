@@ -2146,7 +2146,7 @@
     },
     {
       "slug": "dogum-gunu-cocugu-partide-aglarsa-ne-yapilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-04",
       "title": "Doğum günü çocuğu partide ağlarsa ne yapılır?",
       "question": "Kendi doğum günü partisinde çocuğum ağlamaya başlarsa ya da huysuzlanırsa nasıl davranmalıyım, partiyi nasıl toparlarım?",
@@ -2171,7 +2171,8 @@
         "Animatöre çocuğumun hassas olduğunu önceden söylemeli miyim?"
       ],
       "yazilmayacaklar": "Çocuk psikolojisi ya da gelişim uzmanlığı iddiası, tanı koyan ifadeler, 'animatörümüz her çocuğu susturur' gibi garanti cümleleri, uydurma parti anıları, program süresi ya da ekip sayısı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-05"
     },
     {
       "slug": "cocuk-oyunda-kaybedince-aglarsa-ne-yapilir",

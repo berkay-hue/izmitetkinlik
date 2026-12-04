@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Doğum günü çocuğu partide ağlarsa ne yapılır?</title>
+      <link>https://izmitetkinlik.com/blog/dogum-gunu-cocugu-partide-aglarsa-ne-yapilir/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/dogum-gunu-cocugu-partide-aglarsa-ne-yapilir/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Doğum Günü</category>
+      <description>Doğum günü çocuğu partide ağlarsa ilk dakikalarda ne yapılır, program nasıl esnetilir, pasta anı nasıl yumuşatılır? Veliler için pratik öneriler.</description>
+    </item>
     <item>
       <title>Çocuk partisi için hangi hizmetler seçilmeli?</title>
       <link>https://izmitetkinlik.com/blog/cocuk-partisi-icin-hangi-hizmetler-secilmeli/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Evde çocuk doğum günü öncesi kırılacak eşyalar, oyun alanı, mont köşesi, lavabo, sessiz köşe ve toplama için pratik hazırlık listesi.</description>
-    </item>
-    <item>
-      <title>Apartmanda doğum günü partisi nasıl yapılır?</title>
-      <link>https://izmitetkinlik.com/blog/apartmanda-dogum-gunu-komsulari-rahatsiz-etmeden/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/apartmanda-dogum-gunu-komsulari-rahatsiz-etmeden/</guid>
-      <pubDate>Thu, 05 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Apartman dairesinde çocuk partisi: komşulara haber, saat seçimi, halı ve zemin, merdivende karşılama ve sessiz oyun aralıkları için öneriler.</description>
     </item>
   </channel>
 </rss>
