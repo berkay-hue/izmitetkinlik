@@ -2117,7 +2117,7 @@
     },
     {
       "slug": "cocuk-partisi-icin-hangi-hizmetler-secilmeli",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-03",
       "title": "Çocuk partisi için hangi hizmetler seçilmeli?",
       "question": "Palyaço, yüz boyama, sosis balon, oyunlar, mini disco ve baloncuk şovu arasından partiye uygun hizmetler nasıl seçilir?",
@@ -2141,7 +2141,8 @@
         "Hizmetleri parti günü değiştirmek mümkün mü?"
       ],
       "yazilmayacaklar": "Paket fiyatı, hizmet başı ücret ya da 'avantajlı paket' gibi fiyat ifadesi kullanılmaz; hizmetlerin süresi ya da ekip sayısı için rakam verilmez; sitede olmayan hizmet (sihirbaz, şişme oyun parkı, kostümlü karakter, süsleme vb.) önerilmez; parti günü değişikliğin kesin yapılacağı taahhüdü verilmez.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-04"
     },
     {
       "slug": "dogum-gunu-cocugu-partide-aglarsa-ne-yapilir",

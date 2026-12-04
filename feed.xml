@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Çocuk partisi için hangi hizmetler seçilmeli?</title>
+      <link>https://izmitetkinlik.com/blog/cocuk-partisi-icin-hangi-hizmetler-secilmeli/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-partisi-icin-hangi-hizmetler-secilmeli/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Hizmetler</category>
+      <description>Palyaço, yüz boyama, sosis balon, oyunlar, mini disco ve baloncuk şovu arasından yaşa, alana ve çocuk sayısına göre seçim rehberi.</description>
+    </item>
     <item>
       <title>Kreşte etkinlik için en uygun saat hangisi?</title>
       <link>https://izmitetkinlik.com/blog/kreste-etkinlik-icin-en-uygun-saat/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 05 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Apartman dairesinde çocuk partisi: komşulara haber, saat seçimi, halı ve zemin, merdivende karşılama ve sessiz oyun aralıkları için öneriler.</description>
-    </item>
-    <item>
-      <title>Doğum gününe bütün sınıf davet edilmeli mi?</title>
-      <link>https://izmitetkinlik.com/blog/sinifin-hepsini-dogum-gunune-davet-etmek/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/sinifin-hepsini-dogum-gunune-davet-etmek/</guid>
-      <pubDate>Wed, 04 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Çocuğunuzun doğum gününe tüm sınıfı mı, yakın arkadaşlarını mı çağırmalısınız? Kırgınlık yaşatmadan karar vermek için pratik öneriler.</description>
     </item>
   </channel>
 </rss>
