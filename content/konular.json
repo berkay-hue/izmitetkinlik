@@ -2176,7 +2176,7 @@
     },
     {
       "slug": "cocuk-oyunda-kaybedince-aglarsa-ne-yapilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-05",
       "title": "Çocuk oyunda kaybedince ağlarsa ne yapılır?",
       "question": "Partide ya da okulda yarışmalı oyunlarda kaybeden çocuk ağlarsa ya da küserse ne yapmak gerekir, bunu önlemek mümkün mü?",
@@ -2200,7 +2200,8 @@
         "Sürekli kaybeden bir çocuğu nasıl oyunda tutarız?"
       ],
       "yazilmayacaklar": "Pedagojik ya da psikolojik uzmanlık iddiası, 'bizim oyunlarımızda kimse ağlamaz' gibi garanti, oyun süresi rakamları, sitede olmayan oyun ya da hizmet adları, uydurma vakalar.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-06"
     },
     {
       "slug": "palyaco-rezervasyonu-ne-kadar-onceden-yapilmali",
@@ -2570,6 +2571,430 @@
         "Yüz boyama okul fotoğraf gününe denk gelirse sorun olur mu?"
       ],
       "yazilmayacaklar": "Hukuki zorunluluk ya da mevzuat yorumu, boya için ürün güvenliği iddiaları ve marka adı, tıbbi tavsiye, belirli okul adı, kampanya oranı ya da tarihi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gunu-oyunlarinda-odul-verilmeli-mi",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-19",
+      "title": "Doğum günü oyunlarında ödül verilmeli mi?",
+      "question": "Çocuk doğum günü partisinde oynanan grup oyunlarında kazananlara ödül verilmeli mi, verilecekse nasıl verilmeli ki kimse üzülmesin?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Ödül vermek gerekli mi, yoksa oyunun kendisi yeterli mi?",
+        "Yaşa göre ödül yaklaşımı: küçükler için herkese katılım ödülü, büyükler için tur ödülü",
+        "Halat savaşı, sandalye kapmaca ve yumurta maratonunda kazananı öne çıkarmadan oynatma fikirleri",
+        "Ödül yerine geçebilecekler: alkış turu, sıradaki oyunu seçme hakkı, sosis balon",
+        "Ödül kutusu hazırlarken kontrol listesi: sayı, eşitlik, küçük parça riski",
+        "Ödül anını partinin akışına yerleştirmek"
+      ],
+      "faq": [
+        "Ödül olarak şeker vermek uygun mu?",
+        "Kaybeden çocuğa da bir şey verilmeli mi?",
+        "Ödülleri kim dağıtmalı?",
+        "Ödül vermeden oyun sıkıcı olur mu?"
+      ],
+      "yazilmayacaklar": "İşletmenin ödül ya da hediye getirdiği iddiası; belirli ürün veya marka önerisi; ödül maliyeti ya da fiyatı; çocuk psikolojisi üzerine uzman görüşü gibi sunulan kesin iddialar.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "bahcede-cocuk-dogum-gunu-nasil-hazirlanir",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-20",
+      "title": "Bahçede çocuk doğum günü nasıl hazırlanır?",
+      "question": "Evin ya da sitenin bahçesinde çocuk doğum günü partisi yapmak için alan, oyun, ses ve ikram düzeni nasıl hazırlanır?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#hizmetler",
+        "/#bolgeler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Bahçe partiye uygun mu? Alan, zemin ve gölge kontrolü",
+        "Bahçeyi bölgelere ayırmak: oyun alanı, yüz boyama köşesi, ikram masası",
+        "Elektrik ve ses için prize yakın nokta seçimi",
+        "Açık alanda hangi oyunlar daha iyi işler?",
+        "Hava bozarsa kapalı alan alternatifi",
+        "Komşular ve site yönetimiyle ön bilgilendirme",
+        "Bahçe partisi kontrol listesi"
+      ],
+      "faq": [
+        "Bahçede köpük baloncuk şovu yapılabilir mi?",
+        "Çim mi, beton zemin mi daha uygun?",
+        "Bahçe partisinde müzik sesi ne kadar açık olmalı?"
+      ],
+      "yazilmayacaklar": "Belirli site, park ya da mekân adı; site yönetimi izin kuralları hakkında hukuki bilgi; işletmenin çadır, tente, jeneratör ya da ses sistemi getirdiği iddiası; kurulum süresi ve kadro sayısı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "kostumlu-dogum-gunu-partisi-kostum-sart-mi",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-21",
+      "title": "Kostümlü doğum gününde kostüm şart koşulmalı mı?",
+      "question": "Kostümlü ya da temalı çocuk doğum gününde misafir çocuklardan kostüm istemek doğru mu, kostümü olmayan çocuk dışlanmadan nasıl dahil edilir?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Kostüm istemek mi, önermek mi? Davetiyede doğru ifade",
+        "Kostümü olmayan çocuk için yedek çözümler: taç, maske, yüz boyama",
+        "Kostümle oynanabilecek ve oynanamayacak oyunlar",
+        "Küçük yaşlarda kostüm rahatsızlığı ve yedek kıyafet",
+        "Kostüm temalı yüz boyama fikirleri",
+        "Ev sahibi aile için kostüm partisi kontrol listesi"
+      ],
+      "faq": [
+        "Animatör de temaya uygun gelebilir mi?",
+        "Kostümle dans etmek güvenli mi?",
+        "Yetişkinlerden de kostüm istenmeli mi?"
+      ],
+      "yazilmayacaklar": "İşletmenin belirli karakter kostümleri olduğu iddiası; telifli çizgi film veya marka karakter adları; kostüm kiralama fiyatı veya mağaza önerisi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "arkadaslarla-ortak-dogum-gunu-partisi",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-22",
+      "title": "İki arkadaş ortak doğum günü yapabilir mi?",
+      "question": "Doğum günleri yakın olan iki ya da üç arkadaşın aileleri ortak parti düzenlemek isterse planlama, masraf paylaşımı ve pasta anı nasıl ayarlanır?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#hizmetler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Ortak parti kimler için mantıklı?",
+        "Aileler arasında baştan konuşulması gerekenler: davetli listesi, mekân, bütçe payı",
+        "Her çocuğun kendi anı: ayrı pasta mı, tek pasta mı?",
+        "Hediye açma ve şarkı sırası nasıl düzenlenir?",
+        "Ortak tema ya da iki tema bir arada",
+        "Ortak parti planlama kontrol listesi"
+      ],
+      "faq": [
+        "Davetiyede iki çocuğun adı nasıl yazılır?",
+        "Ortak partide hediye her çocuğa ayrı mı getirilir?",
+        "Animatöre iki doğum günü çocuğu olduğu söylenmeli mi?"
+      ],
+      "yazilmayacaklar": "Ortak partiler için özel fiyat ya da indirim; masraf paylaşımı için rakam ya da oran; kardeş ortak partisi yazısının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gunu-davetine-hediye-ne-alinir",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-23",
+      "title": "Çocuk doğum gününe davetliyken hediye ne alınır?",
+      "question": "Çocuğu bir arkadaşının doğum gününe davet edilen veli, yaşa uygun, makul ve işe yarar bir hediyeyi nasıl seçer?",
+      "category": "rehber",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Hediye seçerken önce neye bakılmalı?",
+        "Yaşa göre genel hediye fikirleri: oyuncak, kitap, boyama, oyun setleri",
+        "Ortak hediye: sınıf velileriyle birlikte almak",
+        "Aileye sormak uygun mu?",
+        "Hediye paketine not ve fiş eklemek",
+        "Kaçınılması gerekenler kontrol listesi"
+      ],
+      "faq": [
+        "Hediye bütçesi nasıl belirlenir?",
+        "Para hediye etmek uygun mu?",
+        "Aynı hediye iki kez gelirse ne yapılır?"
+      ],
+      "yazilmayacaklar": "Marka, mağaza ya da ürün adı; hediye için fiyat rakamı veya aralığı; oyuncak güvenliği hakkında kesin teknik iddialar.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gunu-davetine-nasil-yanit-verilir",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-24",
+      "title": "Doğum günü davetine nasıl yanıt verilir?",
+      "question": "Çocuğun aldığı doğum günü davetine ne zaman ve nasıl katılım ya da katılamama bilgisi verilmeli, ev sahibine neler söylenmeli?",
+      "category": "rehber",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Davete ne zaman yanıt verilmeli?",
+        "Katılacaksanız paylaşılması gereken bilgiler: kişi sayısı, kardeş, alerji",
+        "Katılamayacaksanız kibar bir mesaj örneği",
+        "Son dakika iptalinde ne yapılmalı?",
+        "Kardeşi getirmek için izin istemek",
+        "Ev sahibinin işini kolaylaştıran yanıt kontrol listesi"
+      ],
+      "faq": [
+        "Yanıt vermeden partiye gitmek uygun mu?",
+        "Katılamıyorsak hediye göndermeli miyiz?",
+        "Grup mesajında mı, özelden mi yanıt verilmeli?"
+      ],
+      "yazilmayacaklar": "Davetiye zamanlaması ve davetiye içeriği yazılarının tekrarı; uydurma veli diyalogları ya da vaka anlatımı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocugu-dogum-gunu-partisine-birakip-gitmek",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-25",
+      "title": "Çocuğu doğum günü partisine bırakıp gitmek uygun mu?",
+      "question": "Misafir çocuğun velisi olarak doğum günü partisinde kalmak mı gerekir, çocuğu bırakıp gitmek ne zaman uygundur?",
+      "category": "rehber",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Bırakıp gitmek yaşa ve çocuğa göre değişir",
+        "Ev sahibine önceden sorulacaklar",
+        "Bırakırken paylaşılması gerekenler: telefon, alerji, alış saati",
+        "Küçük yaşlarda neden kalmak daha rahattır?",
+        "Kalıyorsanız ev sahibine nasıl yardımcı olursunuz?",
+        "Bırakıp giden veli için kontrol listesi"
+      ],
+      "faq": [
+        "Animatör varsa veli gitmeli mi?",
+        "Çocuk ağlarsa ne yapmalı?",
+        "Alış saatinde gecikirsem ne olur?"
+      ],
+      "yazilmayacaklar": "Animatörlerin çocukların sorumluluğunu ya da gözetimini üstlendiği iddiası; hukuki sorumluluk değerlendirmesi; ev sahibi ebeveyn yazısının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocuk-partisinde-cocuklar-nasil-teslim-edilir",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-26",
+      "title": "Çocuk partisinde çocuklar velilere nasıl teslim edilir?",
+      "question": "Kalabalık bir çocuk partisinde hangi çocuğun kiminle geldiği ve kime teslim edileceği nasıl karışıklık olmadan takip edilir?",
+      "category": "rehber",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Neden basit bir giriş listesi işe yarar?",
+        "Girişte not alınacaklar: veli adı, telefon, alış saati",
+        "Teslimi kim yapacak? Ev sahibi ailede tek sorumlu",
+        "Parti bitişinde kapıda kalabalık nasıl önlenir?",
+        "Başka bir yetişkin almaya gelirse ne yapılır?",
+        "Teslim kontrol listesi"
+      ],
+      "faq": [
+        "Liste kâğıtta mı, telefonda mı tutulmalı?",
+        "İsim etiketi kullanmak işe yarar mı?",
+        "Animatör teslimle ilgilenir mi?"
+      ],
+      "yazilmayacaklar": "İşletmenin çocuk teslimi ya da güvenlik görevi üstlendiği iddiası; kişisel veri hakkında hukuki tavsiye; güvenlik garantisi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocuk-partisi-icin-ses-sistemi-gerekir-mi",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-27",
+      "title": "Çocuk partisi için ses sistemi gerekir mi?",
+      "question": "Evde, bahçede ya da salonda çocuk partisi için hoparlör ve ses düzeni gerekli mi, nasıl hazırlanır?",
+      "category": "rehber",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Ses düzeni mekâna ve çocuk sayısına göre değişir",
+        "Evde, bahçede ve salonda ses ihtiyacı",
+        "Hoparlörün yeri: priz, kablo ve çocukların geçiş yolu",
+        "Ses seviyesi: dans için açık, oyun anonsu için anlaşılır",
+        "Mekâna sorulacak ses soruları",
+        "Ses düzeni kontrol listesi"
+      ],
+      "faq": [
+        "Telefon hoparlörü yeterli olur mu?",
+        "Animatöre ses düzeni olup olmadığı sorulmalı mı?",
+        "Mikrofon gerekli mi?"
+      ],
+      "yazilmayacaklar": "İşletmenin hoparlör, mikrofon ya da ses sistemi getirdiği iddiası; cihaz marka ve modeli; ses seviyesi için desibel rakamı veya sağlık iddiası; müzik listesi yazısının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "super-kahraman-yuz-boyama-desenleri",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-28",
+      "title": "Süper kahraman yüz boyama desenleri nelerdir?",
+      "question": "Çocukların sık istediği süper kahraman, maske ve kahraman temalı yüz boyama desenleri nelerdir, evde basit hali nasıl yapılır?",
+      "category": "hizmet",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Kahraman desenlerinde temel fikir: göz maskesi ve sembol",
+        "Kolay desenler: maske, yıldız, şimşek, örümcek ağı",
+        "Renk seçimi ve basit uygulama sırası",
+        "Kısa sürede yapılabilecek yanak ve el desenleri",
+        "Yüzüne boya istemeyen çocuk için alternatif",
+        "Yüz boyama öncesi kontrol listesi"
+      ],
+      "faq": [
+        "Bu desenler kız çocuklarına da yapılır mı?",
+        "Desen tam yüze mi yapılmalı?",
+        "Cildi hassas çocuğa ne yapılır?"
+      ],
+      "yazilmayacaklar": "Telifli karakter adları; boya için hipoalerjenik, zararsız, alerji yapmaz gibi iddialar ve marka adı; desen başına süre rakamı; kolay desenler (kedi, kelebek, tavşan) yazısının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocuk-dogum-gununde-hangi-yiyecekler-hazirlanir",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-29",
+      "title": "Çocuk doğum gününde hangi yiyecekler hazırlanır?",
+      "question": "Çocuk doğum günü partisinde çocukların seveceği, kolay yenen ve ortalığı az dağıtan ikram menüsü nasıl hazırlanır?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Çocuk partisinde menü neden basit tutulmalı?",
+        "Elle yenen, az döken ikram fikirleri",
+        "İçecek seçimi ve dökülmeyi azaltmak",
+        "Yetişkinler için ayrı küçük bir masa",
+        "Oyun alanını ikramdan ayrı tutmak",
+        "Menü planlama kontrol listesi"
+      ],
+      "faq": [
+        "Kaç kişilik ikram hazırlanmalı?",
+        "Hazır mı, ev yapımı mı daha iyi?",
+        "Yüz boyamadan önce mi sonra mı yemek yenmeli?"
+      ],
+      "yazilmayacaklar": "İşletmenin ikram ya da yemek hizmeti verdiği iddiası; beslenme veya sağlık iddiası; marka ve mekân adı; yiyecek alerjisi ve ikram zamanı yazılarının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "kreste-palyaco-gelmeden-cocuklar-nasil-hazirlanir",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-30",
+      "title": "Kreşte palyaço gelmeden önce çocuklar nasıl hazırlanır?",
+      "question": "Kreş ya da anaokulu öğretmeni, palyaço veya animatör etkinliğinden önce çocukları nasıl bilgilendirir ve heyecanı nasıl dengeler?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Etkinliği çocuklara önceden anlatmak neden işe yarar?",
+        "Basit bir anlatım: kim gelecek, ne yapacağız?",
+        "Çekingen ya da korkan çocuklar için ön hazırlık",
+        "Sınıfta beklerken yapılabilecek kısa ısınma etkinlikleri",
+        "Kurallar: sırayla yüz boyama, balonu nasıl tutacağız",
+        "Öğretmen için hazırlık kontrol listesi"
+      ],
+      "faq": [
+        "Çocuklara etkinlik sürpriz mi yapılmalı?",
+        "Palyaço fotoğrafı göstermek iyi bir fikir mi?",
+        "Veliler bilgilendirilmeli mi?"
+      ],
+      "yazilmayacaklar": "Pedagojik uzmanlık iddiası; etkinlik süresi ya da ekip sayısı; işletmenin özel uyum programı olduğu iddiası; palyaçodan korkan çocuk ve öğretmenin etkinlik sırasındaki rolü yazılarının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "sinifta-oynanacak-grup-oyunlari",
+      "durum": "bekliyor",
+      "planlanan": "2026-12-31",
+      "title": "Sınıfta hangi grup oyunları oynanabilir?",
+      "question": "Anaokulu ve ilkokul öğretmenleri, sıraların ve masaların olduğu sınıf ortamında hangi hareketli ve sessiz grup oyunlarını oynatabilir?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Sınıf alanını oyuna hazırlamak",
+        "Yerinde oynanan oyunlar: taklit, ritim, heykel oyunu",
+        "Az hareketli takım oyunları",
+        "Yaşa göre seçim: ana sınıfı ve ilkokul",
+        "Oyunlar arasında sakinleşme molası",
+        "Sınıf oyunu kontrol listesi"
+      ],
+      "faq": [
+        "Sınıfta sandalye kapmaca oynanır mı?",
+        "Kaç çocukla oyun daha düzenli olur?",
+        "Müzik olmadan oyun oynanabilir mi?"
+      ],
+      "yazilmayacaklar": "Evde dar alan oyunları yazısının tekrarı; çocuk gelişimi üzerine uzman iddiaları; oyunlar için kesin süre ya da çocuk sayısı rakamı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "okul-etkinligi-icin-yagmur-b-plani",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-01",
+      "title": "Okul etkinliği yağmura kalırsa B planı nasıl yapılır?",
+      "question": "Okul bahçesinde planlanan şenlik ya da animasyon etkinliği hava nedeniyle dışarıda yapılamazsa kapalı alana nasıl taşınır?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "B planını etkinlikten önce belirlemek",
+        "Kapalı alan seçenekleri: spor salonu, konferans salonu, sınıflar",
+        "Programı kapalı alana uyarlamak: hangi bölümler değişir?",
+        "Sınıf sınıf sıraya geçme",
+        "Velilere ve öğretmenlere hızlı bilgilendirme",
+        "Karar saati ve B planı kontrol listesi"
+      ],
+      "faq": [
+        "Karar ne zaman verilmeli?",
+        "Kapalı alanda kar spreyi finali yapılır mı?",
+        "Etkinliği ertelemek daha mı iyi?"
+      ],
+      "yazilmayacaklar": "İşletmenin erteleme veya iptal koşulları hakkında bilgi; belirli bir mevsim ya da tarihe bağlı anlatım; okul adı; alan hazırlığı ve sınıf sırası yazılarının tekrarı.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "okul-etkinliginden-sonra-sinifta-ne-yapilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-02",
+      "title": "Okul etkinliğinden sonra sınıfta ne yapılır?",
+      "question": "Palyaço, animasyon ya da şenlik sonrasında öğretmen etkinliği sınıfta resim, anlatım ve paylaşım çalışmalarıyla nasıl değerlendirir?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Etkinliği konuşmak: Ne yaptık, en çok ne hoşunuza gitti?",
+        "Resim ve boyama çalışması fikirleri",
+        "Etkinlikteki dansları ve oyunları tekrar etmek",
+        "Velilere kısa bilgi notu hazırlamak",
+        "Bir sonraki etkinlik için çocukların fikirlerini toplamak",
+        "Öğretmen için etkinlik sonrası kontrol listesi"
+      ],
+      "faq": [
+        "Etkinlik sonrası hemen ders yapılmalı mı?",
+        "Sosis balonlar sınıfta nerede tutulmalı?",
+        "Çocukların resimleri panoda sergilenebilir mi?"
+      ],
+      "yazilmayacaklar": "Etkinlik sonrası sakinleşme yazısının tekrarı; eğitim uzmanı görüşü gibi sunulan iddialar; çocuk fotoğrafı paylaşımı önerisi; uydurma sınıf anekdotu.",
       "kaynak": "otomatik"
     }
   ]
