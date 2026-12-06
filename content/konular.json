@@ -2205,7 +2205,7 @@
     },
     {
       "slug": "palyaco-rezervasyonu-ne-kadar-onceden-yapilmali",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-06",
       "title": "Palyaço rezervasyonu ne kadar önceden yapılmalı?",
       "question": "Doğum günü ya da okul etkinliği için palyaço veya animatörle ne kadar önceden iletişime geçmeliyim, hangi dönemler daha dolu olur?",
@@ -2231,7 +2231,8 @@
         "Formu doldurduktan sonra ne olur?"
       ],
       "yazilmayacaklar": "Kesin gün ya da hafta sayısı ('en az 3 hafta önce'), kapora, iptal ya da ödeme koşulları, fiyat ve indirim, telefon/WhatsApp numarası, 'her zaman müsaitiz' gibi garanti, kampanya oranı ya da tarihi.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-07"
     },
     {
       "slug": "gurultuden-rahatsiz-olan-cocuk-partide-nasil-rahatlar",
