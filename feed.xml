@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Gürültüden rahatsız olan çocuk partide nasıl rahatlar?</title>
+      <link>https://izmitetkinlik.com/blog/gurultuden-rahatsiz-olan-cocuk-partide-nasil-rahatlar/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/gurultuden-rahatsiz-olan-cocuk-partide-nasil-rahatlar/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Rehber</category>
+      <description>Yüksek müzik ve kalabalıktan yorulan çocuk için partiden önce hazırlık, sessiz köşe, mola işareti ve sakin etkinliklerle pratik öneriler.</description>
+    </item>
     <item>
       <title>Palyaço rezervasyonu ne kadar önceden yapılmalı?</title>
       <link>https://izmitetkinlik.com/blog/palyaco-rezervasyonu-ne-kadar-onceden-yapilmali/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 09 Nov 2026 06:00:00 GMT</pubDate>
       <category>Hizmetler</category>
       <description>Sandalye kapmaca kuralları, küçük çocuklar için elemesiz sürüm, güvenli oyun alanı ve elenen çocuklara verilecek görevler.</description>
-    </item>
-    <item>
-      <title>Mini disco nedir, çocuk partisinde nasıl yapılır?</title>
-      <link>https://izmitetkinlik.com/blog/mini-disco-nedir-cocuk-partisinde/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/mini-disco-nedir-cocuk-partisinde/</guid>
-      <pubDate>Sun, 08 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Hizmetler</category>
-      <description>Mini disco nedir, hangi yaşlara uygun? Taklit dansları, dans maratonu, küçük yaşlar için sade hareketler ve dar alanda mini disco önerileri.</description>
     </item>
   </channel>
 </rss>

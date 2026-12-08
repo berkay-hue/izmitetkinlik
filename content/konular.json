@@ -2236,7 +2236,7 @@
     },
     {
       "slug": "gurultuden-rahatsiz-olan-cocuk-partide-nasil-rahatlar",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-07",
       "title": "Gürültüden rahatsız olan çocuk partide nasıl rahatlar?",
       "question": "Çocuğum yüksek müzik ve kalabalıktan rahatsız oluyor; doğum günü partisinde ya da okul etkinliğinde onun için ne yapabilirim?",
@@ -2261,7 +2261,8 @@
         "Kulaklık takmak partide uygun olur mu?"
       ],
       "yazilmayacaklar": "Tanı, otizm veya duyusal işlemleme gibi tıbbi değerlendirme, tedavi önerisi, uzmanlık ya da özel eğitim iddiası, desibel gibi kesin rakamlar, 'çocuğunuz kesinlikle rahat eder' gibi garanti.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-08"
     },
     {
       "slug": "okul-etkinligine-veliler-davet-edilmeli-mi",
