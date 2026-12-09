@@ -2267,7 +2267,7 @@
     },
     {
       "slug": "okul-etkinligine-veliler-davet-edilmeli-mi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-08",
       "title": "Okul etkinliğine veliler de davet edilmeli mi?",
       "question": "Okulda ya da kreşte palyaço veya şenlik etkinliği yaparken velileri de davet etmeli miyiz, ederse nasıl düzenlemeliyiz?",
@@ -2291,7 +2291,8 @@
         "Sadece yıl sonu şenliğine veli çağırmak yeterli mi?"
       ],
       "yazilmayacaklar": "Belirli okul ya da kurum adı, mevzuat veya resmi izin konusunda hukuki yorum, kişi sayısı sınırı gibi rakamlar, program süresi, ekip sayısı, kampanya oranı ya da tarihi.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-10"
     },
     {
       "slug": "okulda-sinif-sinif-etkinlik-sirasi-nasil-yapilir",

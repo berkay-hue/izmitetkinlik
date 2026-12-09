@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Okul etkinliğine veliler de davet edilmeli mi?</title>
+      <link>https://izmitetkinlik.com/blog/okul-etkinligine-veliler-davet-edilmeli-mi/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/okul-etkinligine-veliler-davet-edilmeli-mi/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Okul &amp; Kreş</category>
+      <description>Okul ya da kreş etkinliğine veli çağırmanın artıları ve eksileri, oturma düzeni, fotoğraf kuralı ve öğretmenler için karar listesi.</description>
+    </item>
     <item>
       <title>Sömestr tatilinde çocuklarla evde ne yapılır?</title>
       <link>https://izmitetkinlik.com/blog/somestr-tatili-evde-cocuk-etkinlikleri/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 11 Nov 2026 06:00:00 GMT</pubDate>
       <category>Rehber</category>
       <description>Doğum gününde çekilen fotoğraflarda diğer çocuklar için izin nasıl istenir, istemeyen ailelere nasıl saygı gösterilir? Pratik öneriler.</description>
-    </item>
-    <item>
-      <title>Yumurta maratonu nasıl oynanır?</title>
-      <link>https://izmitetkinlik.com/blog/yumurta-maratonu-nasil-oynanir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/yumurta-maratonu-nasil-oynanir/</guid>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Hizmetler</category>
-      <description>Kaşıkta yumurta taşıma oyununun kuralları, gerçek yumurta yerine ne kullanılacağı, takım sürümü ve ev, bahçe, salon için uyarlama önerileri.</description>
     </item>
   </channel>
 </rss>
