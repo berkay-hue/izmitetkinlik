@@ -1176,7 +1176,7 @@
     },
     {
       "slug": "somestr-tatili-evde-cocuk-etkinlikleri",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-08",
       "title": "Sömestr Tatilinde Çocuklar İçin Etkinlik ve Parti Fikirleri",
       "question": "Sömestr tatilinde çocuklarla evde ne yapılır, kışın arkadaşlarıyla nasıl eğlenebilirler?",
@@ -1202,7 +1202,8 @@
       ],
       "yazilmayacaklar": "Belirli tarih, mekân, belediye etkinliği ya da ücretsiz program adı uydurma; yalnızca resmi kaynaklara yönlendir. Fiyat ya da kampanya yazma. Çocuk fotoğrafı kullanma.",
       "duzeltme": "Cut the belediye section to one line that links to the ücretsiz etkinlik post, and replace that FAQ with a tatil-specific one (e.g. 'Tatilde arkadaş buluşması hangi saatte yapılmalı?'). Write 'yarıyıl tatili' without a duration and point to the MEB çalışma takvimi. Set month 12.",
-      "son_tarih": "2027-01-15"
+      "son_tarih": "2027-01-15",
+      "yayin": "2026-12-09"
     },
     {
       "slug": "okulda-palyaco-etkinligi-sinif-mi-tum-okul-mu",
