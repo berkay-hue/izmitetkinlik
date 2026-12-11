@@ -2296,7 +2296,7 @@
     },
     {
       "slug": "okulda-sinif-sinif-etkinlik-sirasi-nasil-yapilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-09",
       "title": "Okulda sınıf sınıf etkinlik sırası nasıl yapılır?",
       "question": "Birden fazla sınıfın katılacağı palyaço ya da animasyon etkinliğinde sınıfları nasıl sıraya koyar, çizelgeyi nasıl hazırlarız?",
@@ -2320,7 +2320,8 @@
         "Bir sınıf geç kalırsa sıra nasıl değişir?"
       ],
       "yazilmayacaklar": "Sınıf başına dakika gibi kesin süreler, ekip sayısı, fiyat ya da kampanya ayrıntısı, belirli okul adı, uzman kadro iddiası.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-11"
     },
     {
       "slug": "okulda-animasyon-sirasinda-ogretmen-ne-yapmali",
