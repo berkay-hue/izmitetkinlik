@@ -2325,7 +2325,7 @@
     },
     {
       "slug": "okulda-animasyon-sirasinda-ogretmen-ne-yapmali",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-10",
       "title": "Okulda animasyon sırasında öğretmen ne yapmalı?",
       "question": "Sınıfa palyaço veya animatör geldiğinde öğretmen olarak benim görevim ne, nerede durmalı ve neye dikkat etmeliyim?",
@@ -2350,7 +2350,8 @@
         "Etkinlik sırasında sınıf dışına çıkan çocuk olursa ne olur?"
       ],
       "yazilmayacaklar": "Animatörün çocuk gelişimi ya da pedagoji eğitimi aldığı iddiası, sorumluluk paylaşımına dair hukuki yorum, süre ve ekip sayısı, belirli okul adı, uydurma okul anıları.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-12"
     },
     {
       "slug": "partiye-gec-gelen-cocuk-oyuna-nasil-katilir",
