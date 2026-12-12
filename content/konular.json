@@ -2355,7 +2355,7 @@
     },
     {
       "slug": "partiye-gec-gelen-cocuk-oyuna-nasil-katilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-11",
       "title": "Partiye geç gelen çocuk oyuna nasıl katılır?",
       "question": "Doğum günü partisine geç gelen ya da erken giden misafir çocuklar programı nasıl etkiler, onları oyunlara nasıl dahil ederiz?",
@@ -2379,7 +2379,8 @@
         "Animatöre geç gelecek misafirleri söylemek gerekir mi?"
       ],
       "yazilmayacaklar": "Program süresi ya da kesin dakika, ekip sayısı, 'her çocuğa ayrı ilgi gösteririz' gibi garanti cümleleri, uydurma parti anıları.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-13"
     },
     {
       "slug": "dogum-gunu-sonrasi-tesekkur-mesaji-gonderilir-mi",
