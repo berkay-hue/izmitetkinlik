@@ -2384,7 +2384,7 @@
     },
     {
       "slug": "dogum-gunu-sonrasi-tesekkur-mesaji-gonderilir-mi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-12",
       "title": "Doğum gününden sonra teşekkür mesajı gönderilir mi?",
       "question": "Çocuğumun doğum günü partisinden sonra gelen misafirlere ve hediye getirenlere teşekkür mesajı göndermeli miyim, nasıl yazmalıyım?",
@@ -2408,7 +2408,8 @@
         "Teşekkür mesajına parti fotoğrafı eklenmeli mi?"
       ],
       "yazilmayacaklar": "Müşteri yorumu veya veli sözü, 'misafirleriniz çok memnun kalacak' gibi garanti, başka çocukların fotoğrafını izinsiz paylaşmayı öneren ifade, uydurma örnek aileler.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-14"
     },
     {
       "slug": "cocuk-partisinde-ikram-ne-zaman-verilmeli",
