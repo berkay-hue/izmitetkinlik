@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Çocuk partisinde ikram ne zaman verilmeli?</title>
+      <link>https://izmitetkinlik.com/blog/cocuk-partisinde-ikram-ne-zaman-verilmeli/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-partisinde-ikram-ne-zaman-verilmeli/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Doğum Günü</category>
+      <description>Çocuk partisinde ikram oyunlardan önce mi sonra mı verilir? İkram arasını programa yerleştirmek için örnek akış ve kontrol listesi.</description>
+    </item>
     <item>
       <title>Doğum gününden sonra teşekkür mesajı gönderilir mi?</title>
       <link>https://izmitetkinlik.com/blog/dogum-gunu-sonrasi-tesekkur-mesaji-gonderilir-mi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Çocuk partisini ağlama ve kaos olmadan bitirmek için öneriler: bitişi duyurmak, final etkinliği, hediye çantası, vedalaşma ve velilerin gelişi.</description>
-    </item>
-    <item>
-      <title>Farklı yaşlardaki çocuklar aynı partide nasıl eğlenir?</title>
-      <link>https://izmitetkinlik.com/blog/farkli-yaslarda-cocuklar-ayni-partide/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/farkli-yaslarda-cocuklar-ayni-partide/</guid>
-      <pubDate>Sun, 15 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Rehber</category>
-      <description>Küçük ve büyük çocukların karıştığı partide oyun seçimi, büyüklere görev, sakin köşe, yüz boyama sırası ve dans için pratik öneriler.</description>
     </item>
   </channel>
 </rss>

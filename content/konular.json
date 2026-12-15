@@ -2413,7 +2413,7 @@
     },
     {
       "slug": "cocuk-partisinde-ikram-ne-zaman-verilmeli",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-13",
       "title": "Çocuk partisinde ikram ne zaman verilmeli?",
       "question": "Doğum günü partisinde yiyecek ve içecekleri oyunlardan önce mi, sonra mı vermeliyim; ikram anını programa nasıl yerleştiririm?",
@@ -2438,7 +2438,8 @@
         "Yetişkinlere ikram ayrı saatte mi olmalı?"
       ],
       "yazilmayacaklar": "Program süresi ya da dakika rakamları, işletmenin ikram veya yiyecek hizmeti verdiği iddiası, beslenme ve sağlık tavsiyesi, belirli marka ya da mekân adı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-15"
     },
     {
       "slug": "sosis-balon-patlayinca-cocuk-nasil-teselli-edilir",
