@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sosis balon patlayınca çocuk nasıl teselli edilir?</title>
+      <link>https://izmitetkinlik.com/blog/sosis-balon-patlayinca-cocuk-nasil-teselli-edilir/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/sosis-balon-patlayinca-cocuk-nasil-teselli-edilir/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Rehber</category>
+      <description>Sosis balon patlayınca ağlayan çocuğu sakinleştirme, parçaları toplama ve balonu eve sağlam götürme için velilere pratik öneriler.</description>
+    </item>
     <item>
       <title>Çocuk partisinde ikram ne zaman verilmeli?</title>
       <link>https://izmitetkinlik.com/blog/cocuk-partisinde-ikram-ne-zaman-verilmeli/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 17 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Bir yaş doğum günü için saat seçimi, sakin program, büyük çocuklara etkinlik ve fotoğraf anı üzerine velilere pratik öneriler.</description>
-    </item>
-    <item>
-      <title>Çocuk partisi tatlı bir finalle nasıl biter?</title>
-      <link>https://izmitetkinlik.com/blog/cocuk-partisi-nasil-toparlanir-bitis/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-partisi-nasil-toparlanir-bitis/</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Çocuk partisini ağlama ve kaos olmadan bitirmek için öneriler: bitişi duyurmak, final etkinliği, hediye çantası, vedalaşma ve velilerin gelişi.</description>
     </item>
   </channel>
 </rss>

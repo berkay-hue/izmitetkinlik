@@ -2443,7 +2443,7 @@
     },
     {
       "slug": "sosis-balon-patlayinca-cocuk-nasil-teselli-edilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-14",
       "title": "Sosis balon patlayınca çocuk nasıl teselli edilir?",
       "question": "Partide çocuğun sosis balonu patladığında ya da sönünce ağlarsa ne yapılır, balon eve nasıl sağlam götürülür?",
@@ -2467,7 +2467,8 @@
         "Balonu eve götürmek için poşet kullanmak doğru mu?"
       ],
       "yazilmayacaklar": "Balonun belirli süre dayandığına dair rakam, malzeme güvenliği ya da 'zararsız' iddiası, marka adı, 'her çocuğa yedek balon' gibi sitede olmayan hizmet vaadi; patlayan parçaların küçük çocuklar için gözetim gerektirdiği genel uyarı dışında tıbbi ifade.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-16"
     },
     {
       "slug": "yuz-boyama-istemeyen-cocuk-icin-ne-yapilir",
