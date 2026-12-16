@@ -2472,7 +2472,7 @@
     },
     {
       "slug": "yuz-boyama-istemeyen-cocuk-icin-ne-yapilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-15",
       "title": "Yüz boyama istemeyen çocuk için ne yapılır?",
       "question": "Partide ya da okulda yüz boyama yaptırmak istemeyen ya da yaptıramayan çocuk dışlanmış hissetmesin diye ne yapılabilir?",
@@ -2496,7 +2496,8 @@
         "Kardeşi boyatırken o istemezse sorun olur mu?"
       ],
       "yazilmayacaklar": "Boya için 'hipoalerjenik', 'zararsız', 'dermatolojik test' gibi ürün güvenliği iddiaları, marka adı, tıbbi tavsiye, sitede olmayan alternatif hizmetler (dövme, sim vb.).",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-17"
     },
     {
       "slug": "kreste-etkinlikten-sonra-cocuklar-nasil-sakinlesir",
