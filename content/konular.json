@@ -2501,7 +2501,7 @@
     },
     {
       "slug": "kreste-etkinlikten-sonra-cocuklar-nasil-sakinlesir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-16",
       "title": "Kreşte etkinlikten sonra çocuklar nasıl sakinleşir?",
       "question": "Palyaço, dans ya da mini disco gibi hareketli bir etkinlikten sonra kreşte çocukları günlük düzene nasıl geri döndürebiliriz?",
@@ -2525,7 +2525,8 @@
         "Çocuklar etkinlik bitince ağlarsa ne yapılır?"
       ],
       "yazilmayacaklar": "Çocuk gelişimi ya da pedagoji uzmanlığı iddiası, kesin süre rakamları, belirli kreş adı, ürün güvenliği iddiası, kampanya oranı ya da tarihi.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-18"
     },
     {
       "slug": "dogum-gunu-davetiyesine-neler-yazilmali",
