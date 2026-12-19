@@ -2530,7 +2530,7 @@
     },
     {
       "slug": "dogum-gunu-davetiyesine-neler-yazilmali",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-17",
       "title": "Doğum günü davetiyesine neler yazılmalı?",
       "question": "Çocuk doğum günü davetiyesinde hangi bilgiler mutlaka yer almalı, velilere neyi önceden söylemeliyim?",
@@ -2555,7 +2555,8 @@
         "Katılım bildirimi için son gün yazılmalı mı?"
       ],
       "yazilmayacaklar": "Davetiye gönderme zamanına dair yayındaki yazıyı tekrar etmek, belirli mekân ya da baskı firması adı, fiyat, sitede olmayan davetiye tasarım hizmeti iddiası.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-19"
     },
     {
       "slug": "okulda-yuz-boyamadan-once-velilere-ne-sorulur",
