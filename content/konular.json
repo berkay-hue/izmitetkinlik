@@ -2560,7 +2560,7 @@
     },
     {
       "slug": "okulda-yuz-boyamadan-once-velilere-ne-sorulur",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-18",
       "title": "Okulda yüz boyamadan önce velilere ne sorulur?",
       "question": "Okul veya kreşte yüz boyamalı bir etkinlik yapacağız; velilere önceden hangi bilgileri sormalı, nasıl duyurmalıyız?",
@@ -2584,7 +2584,8 @@
         "Yüz boyama okul fotoğraf gününe denk gelirse sorun olur mu?"
       ],
       "yazilmayacaklar": "Hukuki zorunluluk ya da mevzuat yorumu, boya için ürün güvenliği iddiaları ve marka adı, tıbbi tavsiye, belirli okul adı, kampanya oranı ya da tarihi.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-20"
     },
     {
       "slug": "dogum-gunu-oyunlarinda-odul-verilmeli-mi",
