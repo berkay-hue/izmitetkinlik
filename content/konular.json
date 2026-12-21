@@ -2619,7 +2619,7 @@
     },
     {
       "slug": "bahcede-cocuk-dogum-gunu-nasil-hazirlanir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-20",
       "title": "Bahçede çocuk doğum günü nasıl hazırlanır?",
       "question": "Evin ya da sitenin bahçesinde çocuk doğum günü partisi yapmak için alan, oyun, ses ve ikram düzeni nasıl hazırlanır?",
@@ -2645,7 +2645,8 @@
         "Bahçe partisinde müzik sesi ne kadar açık olmalı?"
       ],
       "yazilmayacaklar": "Belirli site, park ya da mekân adı; site yönetimi izin kuralları hakkında hukuki bilgi; işletmenin çadır, tente, jeneratör ya da ses sistemi getirdiği iddiası; kurulum süresi ve kadro sayısı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-22"
     },
     {
       "slug": "kostumlu-dogum-gunu-partisi-kostum-sart-mi",
@@ -3010,6 +3011,425 @@
         "Çocukların resimleri panoda sergilenebilir mi?"
       ],
       "yazilmayacaklar": "Etkinlik sonrası sakinleşme yazısının tekrarı; eğitim uzmanı görüşü gibi sunulan iddialar; çocuk fotoğrafı paylaşımı önerisi; uydurma sınıf anekdotu.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gununde-kardes-kiskancligi-nasil-onlenir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-03",
+      "title": "Doğum gününde kardeş kıskançlığı nasıl önlenir?",
+      "question": "Bir çocuğun doğum gününde kardeşi kıskanırsa ya da kendini dışlanmış hissederse ebeveynler ne yapabilir?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Kardeş kıskançlığı doğum gününde neden sık görülür?",
+        "Partiden önce kardeşi hazırlamak: neden onun günü olduğunu sade dille anlatmak",
+        "Kardeşe küçük bir görev vermek: davetiye dağıtma, balon sırasını hatırlatma gibi",
+        "Oyunlarda ve yüz boyamada kardeşin de yer alması",
+        "Pasta ve hediye anında kıskançlık belirirse ne yapılır?",
+        "Kontrol listesi: kardeş için parti öncesi, sırası ve sonrası"
+      ],
+      "faq": [
+        "Kardeşe de küçük bir hediye almak gerekir mi?",
+        "Bebek yaştaki kardeş oyunlara katılabilir mi?",
+        "Kardeş partide ağlarsa doğum günü çocuğu ne yapmalı?"
+      ],
+      "yazilmayacaklar": "Kıskançlık hakkında psikolojik teşhis ya da uzman görüşü gibi sunulan iddialar, pedagog/psikolog referansı, animatörün kıskançlığı kesin çözeceği vaadi, uydurma aile hikâyesi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocuk-dogum-gunu-butcesi-nasil-planlanir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-04",
+      "title": "Çocuk doğum günü bütçesi nasıl planlanır?",
+      "question": "Çocuk doğum günü için harcamalar hangi kalemlere ayrılır ve bütçe nasıl önceliklendirilir?",
+      "category": "rehber",
+      "link_targets": [
+        "/#hizmetler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Doğum günü bütçesinde hangi kalemler olur?",
+        "Önce neye karar verilmeli: davetli sayısı mı, mekân mı?",
+        "Ev, bahçe, kafe ve salon arasında masraf kalemleri nasıl değişir?",
+        "Eğlence hizmetlerini tek tek ya da bir arada seçmek",
+        "Tasarruf edilebilecek ve edilmemesi gereken noktalar",
+        "Kontrol listesi: bütçe tablosu şablonu (rakamsız kalemler)"
+      ],
+      "faq": [
+        "Palyaço fiyatı neye göre değişir?",
+        "Teklif isterken hangi bilgileri paylaşmak gerekir?",
+        "Bütçe kısıtlıysa hangi hizmet öne alınabilir?"
+      ],
+      "yazilmayacaklar": "Hiçbir fiyat, rakam ya da aralık; 'uygun fiyat', 'en ucuz', indirim oranı; mekânların fiyatları; sabit fiyat listesi varmış gibi ifadeler. Fiyatın süreye, çocuk sayısına, hizmetlere ve konuma göre verildiği söylenir.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "sinif-etkinligi-masrafi-velilerle-nasil-paylasilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-05",
+      "title": "Sınıf etkinliği masrafı velilerle nasıl paylaşılır?",
+      "question": "Öğretmen ya da sınıf veli temsilcisi, sınıf etkinliğinin masrafını velilerle adil ve şeffaf biçimde nasıl paylaşabilir?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Masraf paylaşımına kim karar verir, okul idaresiyle nasıl konuşulur?",
+        "Velilere bilgi verirken neler açıkça yazılmalı?",
+        "Katkı sunamayan ailelerin dışlanmaması için yapılabilecekler",
+        "Toplanan katkının kaydını şeffaf tutmak",
+        "Teklif alırken etkinlik bilgilerini netleştirmek",
+        "Kontrol listesi: duyuru, onay, kayıt, teşekkür"
+      ],
+      "faq": [
+        "Katkı zorunlu tutulmalı mı?",
+        "Teklif tek sınıf için mi tüm okul için mi istenmeli?",
+        "Okullar için dönemsel kampanya olur mu?"
+      ],
+      "yazilmayacaklar": "Kişi başı tutar ya da herhangi bir rakam, kampanya oranı veya tarihi, okul mevzuatı hakkında hukuki yorum, belirli okul adları, para toplama konusunda kesin kural iddiası.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gunu-hafta-ici-mi-hafta-sonu-mu",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-06",
+      "title": "Doğum günü hafta içi mi, hafta sonu mu yapılmalı?",
+      "question": "Çocuk doğum günü partisini hafta içi akşam mı yoksa hafta sonu mu yapmak daha uygun olur?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Hafta sonu partisinin artıları ve eksileri",
+        "Hafta içi akşam partisi ne zaman mantıklı?",
+        "Okul ve kreş saatleri, ödev ve ertesi gün uykusu",
+        "Doğum günü hafta içine denk gelirse ne yapılabilir?",
+        "Hafta sonlarının yoğun olması ve erken planlama",
+        "Karşılaştırma tablosu: hafta içi ve hafta sonu"
+      ],
+      "faq": [
+        "Doğum günü tam gününde mi kutlanmalı?",
+        "Hafta içi partisi daha kısa mı tutulmalı?",
+        "Hafta sonu için ne kadar önceden yazmak gerekir?"
+      ],
+      "yazilmayacaklar": "Belirli tarih ya da yıl, hafta içi/hafta sonu fiyat farkı, müsaitlik garantisi, kesin parti süresi, belirli mekânların çalışma saatleri.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "sosis-balonla-hangi-figurler-yapilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-07",
+      "title": "Sosis balonla hangi figürler yapılır?",
+      "question": "Çocuk partilerinde sosis balondan hangi figürler yapılır ve çocuklar arasında nasıl dağıtılır?",
+      "category": "hizmet",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Sosis balon nedir, partide nasıl kullanılır?",
+        "Sevilen figürler: köpek, kılıç, çiçek",
+        "Yaşa göre figür seçimi: küçükler ve büyükler",
+        "Her çocuğa kendi balonu: sıra nasıl düzenlenir?",
+        "Balonu partiden sonra korumak için ipuçları",
+        "Kontrol listesi: sosis balon için alan ve sıra hazırlığı"
+      ],
+      "faq": [
+        "Çocuk istediği figürü seçebilir mi?",
+        "Sosis balon yüz boyamayla aynı anda yapılabilir mi?",
+        "Kılıç balonla oynarken nelere dikkat edilmeli?"
+      ],
+      "yazilmayacaklar": "Sitede olmayan figürlerin hizmet olarak sunulduğu iddiası, figür sayısı ya da hazırlanma süresi, balon markası, balonun zararsız ya da patlamaz olduğu iddiası; küçük parçaların gözetimde verilmesi gerektiği genel uyarı olarak geçebilir.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "anaokulunda-yasa-gore-etkinlik-nasil-secilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-08",
+      "title": "Anaokulunda yaşa göre etkinlik nasıl seçilir?",
+      "question": "Anaokulunda 3, 4 ve 5 yaş sınıfları için animasyon ve oyun etkinlikleri nasıl farklılaştırılır?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Yaş grupları arasında etkinlik neden farklı planlanır?",
+        "3 yaş sınıfı: kısa, basit ve sakin oyunlar",
+        "4 yaş sınıfı: müzik, dans ve taklit oyunları",
+        "5 yaş sınıfı: kurallı ve takımlı oyunlar",
+        "Karma yaş gruplarında ortak program",
+        "Tablo: yaş grubuna göre uygun oyun ve hizmetler"
+      ],
+      "faq": [
+        "Farklı yaş sınıfları aynı salonda birlikte etkinlik yapabilir mi?",
+        "Yüz boyama en küçük sınıflarda yapılır mı?",
+        "Programı yaşa göre kim belirler?"
+      ],
+      "yazilmayacaklar": "Çocuk gelişimi uzmanı görüşü gibi sunulan iddialar, pedagog/uzman kadro, kesin süre ya da sınıf başına dakika, gelişimsel kazanım vaadi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "ilkokulda-animasyon-etkinligi-nasil-olmali",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-09",
+      "title": "İlkokulda animasyon etkinliği nasıl olmalı?",
+      "question": "İlkokul öğrencileri için palyaço ya da animatör etkinliği anaokulundan nasıl farklı planlanmalı?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "İlkokul öğrencileri hangi etkinliklerden hoşlanır?",
+        "Palyaço mu, animatör mü: büyük çocuklarda ton nasıl ayarlanır?",
+        "Yarışmalı grup oyunları: halat savaşı, sandalye kapmaca, yumurta maratonu",
+        "Dans maratonu ve mini disco",
+        "Tek sınıf mı, okul şenliği mi?",
+        "Öğretmenlerle koordinasyon için kontrol listesi"
+      ],
+      "faq": [
+        "Üst sınıflar palyaçoyu çocukça bulursa ne yapılır?",
+        "Yüz boyama ilkokul öğrencilerine de yapılır mı?",
+        "Etkinlik ders saatini nasıl etkiler?"
+      ],
+      "yazilmayacaklar": "Belirli okul adı, öğrenci ya da okul sayısı, kesin süre veya ekip büyüklüğü, eğitsel/pedagojik kazanım iddiası, kampanya oranı ya da tarihi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocuk-dogum-gunu-susleme-nasil-yapilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-10",
+      "title": "Çocuk doğum günü süslemesi nasıl yapılır?",
+      "question": "Evde ya da salonda çocuk doğum günü süslemesi pratik ve güvenli biçimde nasıl yapılır?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Süslemeye nereden başlanmalı?",
+        "Pasta masası ve fotoğraf köşesi",
+        "Oyun ve dans alanını süslerden boş bırakmak",
+        "Balon, kâğıt süs ve renk seçimi",
+        "Süslemeyi ne zaman kurup ne zaman toplamak gerekir?",
+        "Kontrol listesi: süsleme malzemeleri ve güvenlik"
+      ],
+      "faq": [
+        "Süsleme bir gün önceden yapılabilir mi?",
+        "Kiralık salonda süsleme için neye dikkat edilir?",
+        "Küçük çocuklar için hangi süslerden kaçınılmalı?"
+      ],
+      "yazilmayacaklar": "İşletmenin süsleme ya da dekor hizmeti verdiği iddiası, marka ya da mağaza adı, malzeme fiyatı, belirli mekânların kuralları.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gunu-partisi-ertelenirse-ne-yapilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-11",
+      "title": "Doğum günü partisi ertelenirse ne yapılır?",
+      "question": "Çocuk hastalanır ya da beklenmedik bir durum olursa doğum günü partisi nasıl ertelenir ve davetlilere nasıl haber verilir?",
+      "category": "rehber",
+      "link_targets": [
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Ertelemeye ne zaman karar vermek gerekir?",
+        "Davetlilere nasıl ve ne zaman haber verilir?",
+        "Çocuğa ertelemeyi nasıl anlatırsınız?",
+        "Mekân ve hizmet sağlayıcılarla iletişim",
+        "Yeni tarih seçerken dikkat edilecekler",
+        "Kontrol listesi: erteleme günü yapılacaklar"
+      ],
+      "faq": [
+        "Erteleme mesajında neler yazılmalı?",
+        "Doğum gününde küçük bir aile kutlaması yapılabilir mi?",
+        "Yeni tarih için ne kadar erken yazmak gerekir?"
+      ],
+      "yazilmayacaklar": "İşletmenin iptal, iade ya da tarih değişikliği politikası hakkında iddia, ücret ya da kapora bilgisi, hastalık hakkında tıbbi tavsiye, mekânların iptal kuralları.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "cocuk-kendi-dogum-gunu-planina-nasil-katilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-12",
+      "title": "Çocuk kendi doğum günü planına nasıl katılır?",
+      "question": "Çocuğu kendi doğum günü partisinin planlamasına yaşına uygun biçimde nasıl dahil edebiliriz?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Çocuğa hangi kararlarda söz hakkı verilebilir?",
+        "Seçenekleri sınırlı tutmak: iki üç seçenek arasında seçim",
+        "Oyun ve hizmet seçimi: yüz boyama deseni, dans, grup oyunları",
+        "Davetli listesi konusunu çocukla konuşmak",
+        "Beklentiyi yönetmek: her isteğin olamayacağını anlatmak",
+        "Yaşa göre katılım tablosu"
+      ],
+      "faq": [
+        "Küçük çocuklara ne kadar seçim bırakılmalı?",
+        "Çocuk sürekli fikir değiştirirse ne yapılır?",
+        "Çocuğun istediği hizmeti önceden bildirmek gerekir mi?"
+      ],
+      "yazilmayacaklar": "Psikolojik ya da gelişimsel kesin iddialar, uzman görüşü, sitede olmayan hizmetler (karakter kostümü, sihirbazlık vb.), uydurma aile örnekleri.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "dogum-gununde-hangi-anlarin-fotografi-cekilmeli",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-13",
+      "title": "Doğum gününde hangi anların fotoğrafı çekilmeli?",
+      "question": "Çocuk doğum günü partisinde hatıra için hangi anların fotoğrafını çekmek ve bunu kime emanet etmek gerekir?",
+      "category": "rehber",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Kaçırılmaması gereken anlar hangileri?",
+        "Pasta ve mum anı",
+        "Yüz boyama ve sosis balon sonrası hatıralar",
+        "Oyun ve dans anlarını yakalamak",
+        "Fotoğrafı kime emanet etmeli?",
+        "Kontrol listesi: telefon şarjı, ışık, çekim listesi"
+      ],
+      "faq": [
+        "Ebeveyn hem fotoğraf çekip hem partiye nasıl odaklanır?",
+        "Kar spreyi finali fotoğrafta nasıl yakalanır?",
+        "Başka çocukların fotoğrafını paylaşmadan önce ne yapılmalı?"
+      ],
+      "yazilmayacaklar": "İşletmenin fotoğraf ya da video hizmeti verdiği iddiası, yazıda çocuk fotoğrafı ya da <img>, kamera veya uygulama markası, işletmenin çekilen fotoğrafları paylaştığı iddiası.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "11-12-yas-dogum-gununde-ne-yapilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-14",
+      "title": "11-12 yaş doğum gününde ne yapılır?",
+      "question": "Palyaçoyu çocukça bulmaya başlayan 11-12 yaş çocuklar için doğum günü partisi nasıl planlanır?",
+      "category": "dogum-gunu",
+      "link_targets": [
+        "/#hizmetler",
+        "/#etkinlikler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Bu yaşta çocukların parti beklentisi neden değişir?",
+        "Palyaço yerine animatör: tonu yaşa göre ayarlamak",
+        "Yarışmalı grup oyunları ve takımlar",
+        "Dans maratonu ve müzikli eğlence",
+        "Yüz boyamada süper kahraman ve cesur desenler",
+        "Çocuğun fikrini almak için soru listesi"
+      ],
+      "faq": [
+        "Bu yaşta animatör yine de ilgi görür mü?",
+        "Kız ve erkek çocukların karışık olduğu grupta hangi oyunlar uygun?",
+        "Parti evde yapılırsa nasıl düzenlenir?"
+      ],
+      "yazilmayacaklar": "Sitede olmayan hizmetler (lazer tag, oyun konsolu, DJ, sihirbazlık vb.), kesin süre, fiyat, 'bu yaş grubunda en çok tercih edilen' gibi sayısal iddialar.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "kreste-toplu-dogum-gunu-kutlamasi-nasil-yapilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-15",
+      "title": "Kreşte toplu doğum günü kutlaması nasıl yapılır?",
+      "question": "Kreş ve anaokulunda aynı dönemde doğan çocukların doğum günleri toplu bir kutlamayla nasıl planlanır?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Toplu doğum günü kutlaması neden tercih edilir?",
+        "Hangi çocukların birlikte kutlanacağına karar vermek",
+        "Her doğum günü çocuğunun kendini özel hissetmesi",
+        "Velilerle iletişim ve ikram konusu",
+        "Program akışı: oyun, yüz boyama, sosis balon, pasta anı",
+        "Öğretmen için kontrol listesi"
+      ],
+      "faq": [
+        "Toplu kutlamada her çocuğa ayrı pasta gerekir mi?",
+        "Doğum günü tatile denk gelen çocuklar nasıl dahil edilir?",
+        "Yiyecek alerjisi olan çocuklar için ne yapılmalı?"
+      ],
+      "yazilmayacaklar": "Belirli kreş adı, kreş mevzuatı ya da gıda kuralları hakkında hukuki yorum, kesin süre ya da ekip büyüklüğü, alerji konusunda tıbbi tavsiye, kampanya oranı veya tarihi.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "okul-etkinligi-icin-tarih-nasil-secilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-16",
+      "title": "Okul etkinliği için tarih nasıl seçilir?",
+      "question": "Okul ya da kreş idaresi animasyonlu bir etkinlik için dönem içinde en uygun günü nasıl belirleyebilir?",
+      "category": "okul-kres",
+      "link_targets": [
+        "/#okullar",
+        "/#sss",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Tarih seçerken önce neye bakılmalı?",
+        "Sınav, veli toplantısı ve diğer okul programlarıyla çakışmayı önlemek",
+        "Haftanın hangi günü daha uygun?",
+        "Kapalı ve açık alan seçimine göre yedek tarih belirlemek",
+        "Okul dönemlerinin yoğun olması ve erken iletişim",
+        "Kontrol listesi: tarih kararı öncesi sorular"
+      ],
+      "faq": [
+        "Yedek tarih belirlemek gerekir mi?",
+        "Tarih kesinleşmeden teklif istenebilir mi?",
+        "Birden fazla sınıf farklı günlerde etkinlik yapabilir mi?"
+      ],
+      "yazilmayacaklar": "Belirli yıl, akademik takvim ya da tatil tarihleri, müsaitlik garantisi, kampanya oranı veya tarihi, okul adı, kesin süre.",
+      "kaynak": "otomatik"
+    },
+    {
+      "slug": "aile-toplantisinda-cocuklar-nasil-eglendirilir",
+      "durum": "bekliyor",
+      "planlanan": "2027-01-17",
+      "title": "Aile toplantısında çocuklar nasıl eğlendirilir?",
+      "question": "Kalabalık aile buluşmalarında ve kutlamalarda yetişkinler sohbet ederken çocuklar nasıl eğlendirilir?",
+      "category": "ozel-gun",
+      "link_targets": [
+        "/#etkinlikler",
+        "/#hizmetler",
+        "/#iletisim"
+      ],
+      "outline": [
+        "Aile toplantısında çocuklar neden çabuk sıkılır?",
+        "Çocuklar için ayrı bir oyun alanı ayırmak",
+        "Kuzenleri kaynaştıran grup oyunları",
+        "Yüz boyama, sosis balon ve müzikli eğlence",
+        "Yetişkin programıyla çocuk programını dengelemek",
+        "Kontrol listesi: alan, gözetim, ikram saati"
+      ],
+      "faq": [
+        "Evde yapılan aile toplantısında animatör çağrılabilir mi?",
+        "Bebekler ve büyük çocuklar aynı alanda olabilir mi?",
+        "Çocuk eğlencesi toplantının hangi saatinde yapılmalı?"
+      ],
+      "yazilmayacaklar": "Belirli bayram ya da tarih, sitede olmayan hizmetler, kesin süre veya kadro, uydurma aile hikâyesi, belirli mekân adı.",
       "kaynak": "otomatik"
     }
   ]

@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Bahçede çocuk doğum günü nasıl hazırlanır?</title>
+      <link>https://izmitetkinlik.com/blog/bahcede-cocuk-dogum-gunu-nasil-hazirlanir/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/bahcede-cocuk-dogum-gunu-nasil-hazirlanir/</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Doğum Günü</category>
+      <description>Bahçede çocuk doğum günü için alan, zemin, gölge, oyun bölgeleri, ses düzeni, ikram masası ve kötü hava planı. Kontrol listesiyle.</description>
+    </item>
     <item>
       <title>Doğum günü oyunlarında ödül verilmeli mi?</title>
       <link>https://izmitetkinlik.com/blog/dogum-gunu-oyunlarinda-odul-verilmeli-mi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 23 Nov 2026 06:00:00 GMT</pubDate>
       <category>Doğum Günü</category>
       <description>Sürpriz doğum günü her çocuğa uygun mu? Yaşa ve mizaca göre sürprizin dozu, yarı sürpriz fikri, palyaço girişi ve adım adım kontrol listesi.</description>
-    </item>
-    <item>
-      <title>Doğum gününde yetişkin misafirler nasıl ağırlanır?</title>
-      <link>https://izmitetkinlik.com/blog/dogum-gununde-yetiskin-misafirler-nasil-agirlanir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/dogum-gununde-yetiskin-misafirler-nasil-agirlanir/</guid>
-      <pubDate>Sun, 22 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Doğum Günü</category>
-      <description>Çocuk doğum gününe gelen anne, baba ve akrabalar için oturma düzeni, ikram zamanı, ses dengesi ve hazırlık listesi.</description>
     </item>
   </channel>
 </rss>
