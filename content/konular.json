@@ -2589,7 +2589,7 @@
     },
     {
       "slug": "dogum-gunu-oyunlarinda-odul-verilmeli-mi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-19",
       "title": "Doğum günü oyunlarında ödül verilmeli mi?",
       "question": "Çocuk doğum günü partisinde oynanan grup oyunlarında kazananlara ödül verilmeli mi, verilecekse nasıl verilmeli ki kimse üzülmesin?",
@@ -2614,7 +2614,8 @@
         "Ödül vermeden oyun sıkıcı olur mu?"
       ],
       "yazilmayacaklar": "İşletmenin ödül ya da hediye getirdiği iddiası; belirli ürün veya marka önerisi; ödül maliyeti ya da fiyatı; çocuk psikolojisi üzerine uzman görüşü gibi sunulan kesin iddialar.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-21"
     },
     {
       "slug": "bahcede-cocuk-dogum-gunu-nasil-hazirlanir",
