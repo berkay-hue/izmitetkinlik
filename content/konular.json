@@ -2650,7 +2650,7 @@
     },
     {
       "slug": "kostumlu-dogum-gunu-partisi-kostum-sart-mi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-21",
       "title": "Kostümlü doğum gününde kostüm şart koşulmalı mı?",
       "question": "Kostümlü ya da temalı çocuk doğum gününde misafir çocuklardan kostüm istemek doğru mu, kostümü olmayan çocuk dışlanmadan nasıl dahil edilir?",
@@ -2674,7 +2674,8 @@
         "Yetişkinlerden de kostüm istenmeli mi?"
       ],
       "yazilmayacaklar": "İşletmenin belirli karakter kostümleri olduğu iddiası; telifli çizgi film veya marka karakter adları; kostüm kiralama fiyatı veya mağaza önerisi.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-23"
     },
     {
       "slug": "arkadaslarla-ortak-dogum-gunu-partisi",
