@@ -2679,7 +2679,7 @@
     },
     {
       "slug": "arkadaslarla-ortak-dogum-gunu-partisi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-22",
       "title": "İki arkadaş ortak doğum günü yapabilir mi?",
       "question": "Doğum günleri yakın olan iki ya da üç arkadaşın aileleri ortak parti düzenlemek isterse planlama, masraf paylaşımı ve pasta anı nasıl ayarlanır?",
@@ -2704,7 +2704,8 @@
         "Animatöre iki doğum günü çocuğu olduğu söylenmeli mi?"
       ],
       "yazilmayacaklar": "Ortak partiler için özel fiyat ya da indirim; masraf paylaşımı için rakam ya da oran; kardeş ortak partisi yazısının tekrarı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-24"
     },
     {
       "slug": "dogum-gunu-davetine-hediye-ne-alinir",
