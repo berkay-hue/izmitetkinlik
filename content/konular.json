@@ -2709,7 +2709,7 @@
     },
     {
       "slug": "dogum-gunu-davetine-hediye-ne-alinir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-23",
       "title": "Çocuk doğum gününe davetliyken hediye ne alınır?",
       "question": "Çocuğu bir arkadaşının doğum gününe davet edilen veli, yaşa uygun, makul ve işe yarar bir hediyeyi nasıl seçer?",
@@ -2733,7 +2733,8 @@
         "Aynı hediye iki kez gelirse ne yapılır?"
       ],
       "yazilmayacaklar": "Marka, mağaza ya da ürün adı; hediye için fiyat rakamı veya aralığı; oyuncak güvenliği hakkında kesin teknik iddialar.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-25"
     },
     {
       "slug": "dogum-gunu-davetine-nasil-yanit-verilir",

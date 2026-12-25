@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Çocuk doğum gününe davetliyken hediye ne alınır?</title>
+      <link>https://izmitetkinlik.com/blog/dogum-gunu-davetine-hediye-ne-alinir/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/dogum-gunu-davetine-hediye-ne-alinir/</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Rehber</category>
+      <description>Doğum gününe davetli çocuk için yaşa uygun, makul ve işe yarar hediye seçimi: yaşa göre fikirler, ortak hediye, not, fiş ve kaçınılacaklar.</description>
+    </item>
     <item>
       <title>İki arkadaş ortak doğum günü yapabilir mi?</title>
       <link>https://izmitetkinlik.com/blog/arkadaslarla-ortak-dogum-gunu-partisi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
       <category>Rehber</category>
       <description>Halat savaşı çocuk partisinde ve okulda nasıl kurulur? Alan seçimi, adil takımlar, kaybeden takım ve güvenlik için pratik öneriler.</description>
-    </item>
-    <item>
-      <title>Çocuk partisi için müzik listesi nasıl hazırlanır?</title>
-      <link>https://izmitetkinlik.com/blog/cocuk-partisi-icin-muzik-listesi-nasil-hazirlanir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-partisi-icin-muzik-listesi-nasil-hazirlanir/</guid>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Rehber</category>
-      <description>Çocuk partisinde karşılama, oyun, dans ve pasta anı için müzik listesi nasıl hazırlanır? Yaşa göre seçim, ses ayarı ve kontrol listesi.</description>
     </item>
   </channel>
 </rss>
