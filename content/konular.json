@@ -2738,7 +2738,7 @@
     },
     {
       "slug": "dogum-gunu-davetine-nasil-yanit-verilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-24",
       "title": "Doğum günü davetine nasıl yanıt verilir?",
       "question": "Çocuğun aldığı doğum günü davetine ne zaman ve nasıl katılım ya da katılamama bilgisi verilmeli, ev sahibine neler söylenmeli?",
@@ -2762,7 +2762,8 @@
         "Grup mesajında mı, özelden mi yanıt verilmeli?"
       ],
       "yazilmayacaklar": "Davetiye zamanlaması ve davetiye içeriği yazılarının tekrarı; uydurma veli diyalogları ya da vaka anlatımı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-26"
     },
     {
       "slug": "cocugu-dogum-gunu-partisine-birakip-gitmek",

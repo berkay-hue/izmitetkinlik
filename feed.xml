@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Doğum günü davetine nasıl yanıt verilir?</title>
+      <link>https://izmitetkinlik.com/blog/dogum-gunu-davetine-nasil-yanit-verilir/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/dogum-gunu-davetine-nasil-yanit-verilir/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Rehber</category>
+      <description>Çocuğunuzun aldığı doğum günü davetine ne zaman, nasıl yanıt verilir? Katılım, kibar ret ve son dakika iptali için örnek mesajlar.</description>
+    </item>
     <item>
       <title>Çocuk doğum gününe davetliyken hediye ne alınır?</title>
       <link>https://izmitetkinlik.com/blog/dogum-gunu-davetine-hediye-ne-alinir/</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
       <category>Rehber</category>
       <description>Çocuk partisinde dans maratonu nasıl oynanır? Yaşa göre sade kurallar, elenmesiz oyun, şarkı akışı ve dans alanı hazırlığı için pratik rehber.</description>
-    </item>
-    <item>
-      <title>Halat savaşı çocuklarla nasıl güvenle oynanır?</title>
-      <link>https://izmitetkinlik.com/blog/halat-savasi-cocuklarla-nasil-guvenle-oynanir/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/halat-savasi-cocuklarla-nasil-guvenle-oynanir/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Rehber</category>
-      <description>Halat savaşı çocuk partisinde ve okulda nasıl kurulur? Alan seçimi, adil takımlar, kaybeden takım ve güvenlik için pratik öneriler.</description>
     </item>
   </channel>
 </rss>
