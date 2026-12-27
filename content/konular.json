@@ -2767,7 +2767,7 @@
     },
     {
       "slug": "cocugu-dogum-gunu-partisine-birakip-gitmek",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-25",
       "title": "Çocuğu doğum günü partisine bırakıp gitmek uygun mu?",
       "question": "Misafir çocuğun velisi olarak doğum günü partisinde kalmak mı gerekir, çocuğu bırakıp gitmek ne zaman uygundur?",
@@ -2791,7 +2791,8 @@
         "Alış saatinde gecikirsem ne olur?"
       ],
       "yazilmayacaklar": "Animatörlerin çocukların sorumluluğunu ya da gözetimini üstlendiği iddiası; hukuki sorumluluk değerlendirmesi; ev sahibi ebeveyn yazısının tekrarı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-27"
     },
     {
       "slug": "cocuk-partisinde-cocuklar-nasil-teslim-edilir",
