@@ -2796,7 +2796,7 @@
     },
     {
       "slug": "cocuk-partisinde-cocuklar-nasil-teslim-edilir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-26",
       "title": "Çocuk partisinde çocuklar velilere nasıl teslim edilir?",
       "question": "Kalabalık bir çocuk partisinde hangi çocuğun kiminle geldiği ve kime teslim edileceği nasıl karışıklık olmadan takip edilir?",
@@ -2820,7 +2820,8 @@
         "Animatör teslimle ilgilenir mi?"
       ],
       "yazilmayacaklar": "İşletmenin çocuk teslimi ya da güvenlik görevi üstlendiği iddiası; kişisel veri hakkında hukuki tavsiye; güvenlik garantisi.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-28"
     },
     {
       "slug": "cocuk-partisi-icin-ses-sistemi-gerekir-mi",
