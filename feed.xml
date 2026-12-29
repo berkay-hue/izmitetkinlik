@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Süper kahraman yüz boyama desenleri nelerdir?</title>
+      <link>https://izmitetkinlik.com/blog/super-kahraman-yuz-boyama-desenleri/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/super-kahraman-yuz-boyama-desenleri/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Hizmetler</category>
+      <description>Göz maskesi, yıldız, şimşek ve örümcek ağı gibi süper kahraman yüz boyama desenleri ile evde basit uygulama sırası ve öncesi kontrol listesi.</description>
+    </item>
     <item>
       <title>Çocuk partisi için ses sistemi gerekir mi?</title>
       <link>https://izmitetkinlik.com/blog/cocuk-partisi-icin-ses-sistemi-gerekir-mi/</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
       <category>Okul &amp; Kreş</category>
       <description>Okul öncesinde karne günü için sınıf kutlama akışı, öğretmenin hazırladığı rozet fikri, grup oyunları, mini disco ve yüz boyama önerileri.</description>
-    </item>
-    <item>
-      <title>Okul etkinliği velilere nasıl duyurulur?</title>
-      <link>https://izmitetkinlik.com/blog/okul-etkinligi-velilere-nasil-duyurulur/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/okul-etkinligi-velilere-nasil-duyurulur/</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Okul &amp; Kreş</category>
-      <description>Okul veya kreşte palyaço ve animatör etkinliği velilere nasıl duyurulur? Duyuruda olacak bilgiler, zamanlama ve kontrol listesi.</description>
     </item>
   </channel>
 </rss>

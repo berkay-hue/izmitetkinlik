@@ -2854,7 +2854,7 @@
     },
     {
       "slug": "super-kahraman-yuz-boyama-desenleri",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-28",
       "title": "Süper kahraman yüz boyama desenleri nelerdir?",
       "question": "Çocukların sık istediği süper kahraman, maske ve kahraman temalı yüz boyama desenleri nelerdir, evde basit hali nasıl yapılır?",
@@ -2878,7 +2878,8 @@
         "Cildi hassas çocuğa ne yapılır?"
       ],
       "yazilmayacaklar": "Telifli karakter adları; boya için hipoalerjenik, zararsız, alerji yapmaz gibi iddialar ve marka adı; desen başına süre rakamı; kolay desenler (kedi, kelebek, tavşan) yazısının tekrarı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-30"
     },
     {
       "slug": "cocuk-dogum-gununde-hangi-yiyecekler-hazirlanir",
