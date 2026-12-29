@@ -2825,7 +2825,7 @@
     },
     {
       "slug": "cocuk-partisi-icin-ses-sistemi-gerekir-mi",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-27",
       "title": "Çocuk partisi için ses sistemi gerekir mi?",
       "question": "Evde, bahçede ya da salonda çocuk partisi için hoparlör ve ses düzeni gerekli mi, nasıl hazırlanır?",
@@ -2849,7 +2849,8 @@
         "Mikrofon gerekli mi?"
       ],
       "yazilmayacaklar": "İşletmenin hoparlör, mikrofon ya da ses sistemi getirdiği iddiası; cihaz marka ve modeli; ses seviyesi için desibel rakamı veya sağlık iddiası; müzik listesi yazısının tekrarı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-29"
     },
     {
       "slug": "super-kahraman-yuz-boyama-desenleri",

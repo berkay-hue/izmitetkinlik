@@ -6,7 +6,15 @@
     <atom:link href="https://izmitetkinlik.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kocaeli ve Sakarya'da çocuk etkinlikleri, doğum günü, okul şenliği ve özel günler için palyaço ve animatör rehberi.</description>
     <language>tr-TR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Çocuk partisi için ses sistemi gerekir mi?</title>
+      <link>https://izmitetkinlik.com/blog/cocuk-partisi-icin-ses-sistemi-gerekir-mi/</link>
+      <guid isPermaLink="true">https://izmitetkinlik.com/blog/cocuk-partisi-icin-ses-sistemi-gerekir-mi/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Rehber</category>
+      <description>Evde, bahçede ya da salonda çocuk partisi için hoparlör gerekir mi? Hoparlörün yeri, ses seviyesi, mekâna sorulacaklar ve kontrol listesi.</description>
+    </item>
     <item>
       <title>Çocuk partisinde çocuklar velilere nasıl teslim edilir?</title>
       <link>https://izmitetkinlik.com/blog/cocuk-partisinde-cocuklar-nasil-teslim-edilir/</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
       <category>Okul &amp; Kreş</category>
       <description>Okul veya kreşte palyaço ve animatör etkinliği velilere nasıl duyurulur? Duyuruda olacak bilgiler, zamanlama ve kontrol listesi.</description>
-    </item>
-    <item>
-      <title>Kalabalık grupta yüz boyama sırası nasıl düzenlenir?</title>
-      <link>https://izmitetkinlik.com/blog/kalabalik-grupta-yuz-boyama-sirasi/</link>
-      <guid isPermaLink="true">https://izmitetkinlik.com/blog/kalabalik-grupta-yuz-boyama-sirasi/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
-      <category>Okul &amp; Kreş</category>
-      <description>Okulda, kreşte ya da kalabalık partide yüz boyama sırası nasıl kurulur? Grup listesi, paralel etkinlik ve desen seçimi önerileri.</description>
     </item>
   </channel>
 </rss>
