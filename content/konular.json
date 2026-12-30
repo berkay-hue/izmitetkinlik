@@ -2883,7 +2883,7 @@
     },
     {
       "slug": "cocuk-dogum-gununde-hangi-yiyecekler-hazirlanir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-29",
       "title": "Çocuk doğum gününde hangi yiyecekler hazırlanır?",
       "question": "Çocuk doğum günü partisinde çocukların seveceği, kolay yenen ve ortalığı az dağıtan ikram menüsü nasıl hazırlanır?",
@@ -2907,7 +2907,8 @@
         "Yüz boyamadan önce mi sonra mı yemek yenmeli?"
       ],
       "yazilmayacaklar": "İşletmenin ikram ya da yemek hizmeti verdiği iddiası; beslenme veya sağlık iddiası; marka ve mekân adı; yiyecek alerjisi ve ikram zamanı yazılarının tekrarı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2026-12-31"
     },
     {
       "slug": "kreste-palyaco-gelmeden-cocuklar-nasil-hazirlanir",
