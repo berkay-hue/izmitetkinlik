@@ -2912,7 +2912,7 @@
     },
     {
       "slug": "kreste-palyaco-gelmeden-cocuklar-nasil-hazirlanir",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-30",
       "title": "Kreşte palyaço gelmeden önce çocuklar nasıl hazırlanır?",
       "question": "Kreş ya da anaokulu öğretmeni, palyaço veya animatör etkinliğinden önce çocukları nasıl bilgilendirir ve heyecanı nasıl dengeler?",
@@ -2936,7 +2936,8 @@
         "Veliler bilgilendirilmeli mi?"
       ],
       "yazilmayacaklar": "Pedagojik uzmanlık iddiası; etkinlik süresi ya da ekip sayısı; işletmenin özel uyum programı olduğu iddiası; palyaçodan korkan çocuk ve öğretmenin etkinlik sırasındaki rolü yazılarının tekrarı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2027-01-01"
     },
     {
       "slug": "sinifta-oynanacak-grup-oyunlari",
