@@ -2941,7 +2941,7 @@
     },
     {
       "slug": "sinifta-oynanacak-grup-oyunlari",
-      "durum": "bekliyor",
+      "durum": "yayinlandi",
       "planlanan": "2026-12-31",
       "title": "Sınıfta hangi grup oyunları oynanabilir?",
       "question": "Anaokulu ve ilkokul öğretmenleri, sıraların ve masaların olduğu sınıf ortamında hangi hareketli ve sessiz grup oyunlarını oynatabilir?",
@@ -2965,7 +2965,8 @@
         "Müzik olmadan oyun oynanabilir mi?"
       ],
       "yazilmayacaklar": "Evde dar alan oyunları yazısının tekrarı; çocuk gelişimi üzerine uzman iddiaları; oyunlar için kesin süre ya da çocuk sayısı rakamı.",
-      "kaynak": "otomatik"
+      "kaynak": "otomatik",
+      "yayin": "2027-01-02"
     },
     {
       "slug": "okul-etkinligi-icin-yagmur-b-plani",
